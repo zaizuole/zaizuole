@@ -1,0 +1,51 @@
+{
+  "days": [
+    {
+      "day": "2026-12-01",
+      "sources": [
+        {
+          "billable_total_tokens": 2576742,
+          "cache_creation_input_tokens": 0,
+          "cached_input_tokens": 2527744,
+          "conversation_count": 12,
+          "estimated_cost_usd": "0.375346",
+          "input_tokens": 45926,
+          "output_tokens": 3072,
+          "reasoning_output_tokens": 188,
+          "source": "codex",
+          "total_tokens": 2576742,
+          "unpriced_total_tokens": 0
+        },
+        {
+          "billable_total_tokens": 113961,
+          "cache_creation_input_tokens": 0,
+          "cached_input_tokens": 111616,
+          "conversation_count": 1,
+          "estimated_cost_usd": "0.000000",
+          "input_tokens": 2101,
+          "output_tokens": 244,
+          "reasoning_output_tokens": 0,
+          "source": "cursor",
+          "total_tokens": 113961,
+          "unpriced_total_tokens": 113961
+        }
+      ],
+      "totals": {
+        "billable_total_tokens": 2690703,
+        "cache_creation_input_tokens": 0,
+        "cached_input_tokens": 2639360,
+        "conversation_count": 13,
+        "estimated_cost_usd": "0.375346",
+        "input_tokens": 48027,
+        "output_tokens": 3316,
+        "reasoning_output_tokens": 188,
+        "total_tokens": 2690703,
+        "unpriced_total_tokens": 113961
+      }
+    }
+  ],
+  "device_scope": "this-mac-queue",
+  "month": "2026-12",
+  "schema_version": 1,
+  "timezone": "Asia/Shanghai"
+}
