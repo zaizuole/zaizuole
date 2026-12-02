@@ -28,17 +28,17 @@
         "unpriced_total_tokens": 5782121
       },
       {
-        "billable_total_tokens": 32718429898,
-        "cache_creation_input_tokens": 690640391,
-        "cached_input_tokens": 29890254062,
-        "conversation_count": 141645,
+        "billable_total_tokens": 32712753157,
+        "cache_creation_input_tokens": 690438894,
+        "cached_input_tokens": 29884985163,
+        "conversation_count": 141571,
         "estimated_cost_usd": "12986.669851",
-        "input_tokens": 1916013918,
-        "output_tokens": 221521527,
+        "input_tokens": 1915863687,
+        "output_tokens": 221465413,
         "reasoning_output_tokens": 0,
         "source": "cursor",
-        "total_tokens": 32718429898,
-        "unpriced_total_tokens": 6371180884
+        "total_tokens": 32712753157,
+        "unpriced_total_tokens": 6365504143
       },
       {
         "billable_total_tokens": 50509,
@@ -55,20 +55,20 @@
       }
     ],
     "totals": {
-      "billable_total_tokens": 70773902395,
-      "cache_creation_input_tokens": 993255119,
-      "cached_input_tokens": 65938927968,
-      "conversation_count": 371255,
+      "billable_total_tokens": 70768225654,
+      "cache_creation_input_tokens": 993053622,
+      "cached_input_tokens": 65933659069,
+      "conversation_count": 371181,
       "estimated_cost_usd": "33164.190004",
-      "input_tokens": 3650769956,
-      "output_tokens": 334911181,
+      "input_tokens": 3650619725,
+      "output_tokens": 334855067,
       "reasoning_output_tokens": 39691643,
-      "total_tokens": 70773902395,
-      "unpriced_total_tokens": 6376963005
+      "total_tokens": 70768225654,
+      "unpriced_total_tokens": 6371286264
     }
   },
-  "content_sha256": "bf45358f859c709488bcfddf628b48fd56b3a77c6578bc824e60dd8a950a59f7",
-  "content_updated_at": "2026-12-03T07:21:58+08:00",
+  "content_sha256": "ab223ff29c5b767df11b978ca85fb48c499f701ce454cf810c685e7f5161b3b1",
+  "content_updated_at": "2026-12-03T07:37:22+08:00",
   "cost": {
     "kind": "estimate",
     "note": "Sum of TokenTracker computeRowCost. Not an invoice. Unpriced models add 0 and increment unpriced_total_tokens."
