@@ -239,19 +239,32 @@
           "source": "codex",
           "total_tokens": 25631418,
           "unpriced_total_tokens": 0
+        },
+        {
+          "billable_total_tokens": 522841,
+          "cache_creation_input_tokens": 53197,
+          "cached_input_tokens": 464330,
+          "conversation_count": 9,
+          "estimated_cost_usd": "0.000000",
+          "input_tokens": 2350,
+          "output_tokens": 2964,
+          "reasoning_output_tokens": 0,
+          "source": "cursor",
+          "total_tokens": 522841,
+          "unpriced_total_tokens": 522841
         }
       ],
       "totals": {
-        "billable_total_tokens": 25631418,
-        "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 24860288,
-        "conversation_count": 33,
+        "billable_total_tokens": 26154259,
+        "cache_creation_input_tokens": 53197,
+        "cached_input_tokens": 25324618,
+        "conversation_count": 42,
         "estimated_cost_usd": "25.364007",
-        "input_tokens": 761946,
-        "output_tokens": 9184,
+        "input_tokens": 764296,
+        "output_tokens": 12148,
         "reasoning_output_tokens": 647,
-        "total_tokens": 25631418,
-        "unpriced_total_tokens": 0
+        "total_tokens": 26154259,
+        "unpriced_total_tokens": 522841
       }
     }
   ],
