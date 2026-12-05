@@ -271,30 +271,43 @@
       "day": "2026-12-06",
       "sources": [
         {
-          "billable_total_tokens": 166963246,
+          "billable_total_tokens": 178891919,
           "cache_creation_input_tokens": 0,
-          "cached_input_tokens": 163988736,
-          "conversation_count": 359,
-          "estimated_cost_usd": "50.464215",
-          "input_tokens": 2804031,
-          "output_tokens": 170479,
-          "reasoning_output_tokens": 109037,
+          "cached_input_tokens": 175115392,
+          "conversation_count": 402,
+          "estimated_cost_usd": "53.343155",
+          "input_tokens": 3585768,
+          "output_tokens": 190759,
+          "reasoning_output_tokens": 118273,
           "source": "codex",
-          "total_tokens": 166963246,
+          "total_tokens": 178891919,
           "unpriced_total_tokens": 0
+        },
+        {
+          "billable_total_tokens": 487319,
+          "cache_creation_input_tokens": 49812,
+          "cached_input_tokens": 432206,
+          "conversation_count": 9,
+          "estimated_cost_usd": "0.000000",
+          "input_tokens": 2350,
+          "output_tokens": 2951,
+          "reasoning_output_tokens": 0,
+          "source": "cursor",
+          "total_tokens": 487319,
+          "unpriced_total_tokens": 487319
         }
       ],
       "totals": {
-        "billable_total_tokens": 166963246,
-        "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 163988736,
-        "conversation_count": 359,
-        "estimated_cost_usd": "50.464215",
-        "input_tokens": 2804031,
-        "output_tokens": 170479,
-        "reasoning_output_tokens": 109037,
-        "total_tokens": 166963246,
-        "unpriced_total_tokens": 0
+        "billable_total_tokens": 179379238,
+        "cache_creation_input_tokens": 49812,
+        "cached_input_tokens": 175547598,
+        "conversation_count": 411,
+        "estimated_cost_usd": "53.343155",
+        "input_tokens": 3588118,
+        "output_tokens": 193710,
+        "reasoning_output_tokens": 118273,
+        "total_tokens": 179379238,
+        "unpriced_total_tokens": 487319
       }
     }
   ],
