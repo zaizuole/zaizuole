@@ -15,16 +15,16 @@
         "unpriced_total_tokens": 0
       },
       {
-        "billable_total_tokens": 40484210867,
+        "billable_total_tokens": 40494453085,
         "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 38647392647,
-        "conversation_count": 249332,
-        "estimated_cost_usd": "19867.297447",
-        "input_tokens": 1865263959,
-        "output_tokens": 117588443,
-        "reasoning_output_tokens": 42323377,
+        "cached_input_tokens": 38657621383,
+        "conversation_count": 249346,
+        "estimated_cost_usd": "19868.371501",
+        "input_tokens": 1865274414,
+        "output_tokens": 117591470,
+        "reasoning_output_tokens": 42323478,
         "source": "codex",
-        "total_tokens": 40484210867,
+        "total_tokens": 40494453085,
         "unpriced_total_tokens": 5782121
       },
       {
@@ -55,20 +55,20 @@
       }
     ],
     "totals": {
-      "billable_total_tokens": 79350313172,
+      "billable_total_tokens": 79360555390,
       "cache_creation_input_tokens": 1061844042,
-      "cached_input_tokens": 74197373104,
-      "conversation_count": 401661,
-      "estimated_cost_usd": "36191.907557",
-      "input_tokens": 3880760328,
-      "output_tokens": 353766064,
-      "reasoning_output_tokens": 44927193,
-      "total_tokens": 79350313172,
+      "cached_input_tokens": 74207601840,
+      "conversation_count": 401675,
+      "estimated_cost_usd": "36192.981611",
+      "input_tokens": 3880770783,
+      "output_tokens": 353769091,
+      "reasoning_output_tokens": 44927294,
+      "total_tokens": 79360555390,
       "unpriced_total_tokens": 6894618855
     }
   },
-  "content_sha256": "0081786abc6c29d93c06671c43292b2957981772d77bd4d9558f3d1c7416b774",
-  "content_updated_at": "2026-12-12T00:14:12+08:00",
+  "content_sha256": "5f30228c14e133453e4bdf65c75e5e941ca326ef158f038e3d7309d277d19d97",
+  "content_updated_at": "2026-12-12T00:29:37+08:00",
   "cost": {
     "kind": "estimate",
     "note": "Sum of TokenTracker computeRowCost. Not an invoice. Unpriced models add 0 and increment unpriced_total_tokens."
