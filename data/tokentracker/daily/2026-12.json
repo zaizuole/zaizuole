@@ -650,30 +650,43 @@
       "day": "2026-12-13",
       "sources": [
         {
-          "billable_total_tokens": 15286896,
+          "billable_total_tokens": 16580184,
           "cache_creation_input_tokens": 0,
-          "cached_input_tokens": 15138215,
-          "conversation_count": 56,
-          "estimated_cost_usd": "1.925191",
-          "input_tokens": 134430,
-          "output_tokens": 14251,
-          "reasoning_output_tokens": 39,
+          "cached_input_tokens": 16419172,
+          "conversation_count": 63,
+          "estimated_cost_usd": "2.094949",
+          "input_tokens": 144636,
+          "output_tokens": 16376,
+          "reasoning_output_tokens": 59,
           "source": "codex",
-          "total_tokens": 15286896,
+          "total_tokens": 16580184,
           "unpriced_total_tokens": 0
+        },
+        {
+          "billable_total_tokens": 663262,
+          "cache_creation_input_tokens": 0,
+          "cached_input_tokens": 573440,
+          "conversation_count": 15,
+          "estimated_cost_usd": "0.000000",
+          "input_tokens": 82714,
+          "output_tokens": 7108,
+          "reasoning_output_tokens": 0,
+          "source": "cursor",
+          "total_tokens": 663262,
+          "unpriced_total_tokens": 663262
         }
       ],
       "totals": {
-        "billable_total_tokens": 15286896,
+        "billable_total_tokens": 17243446,
         "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 15138215,
-        "conversation_count": 56,
-        "estimated_cost_usd": "1.925191",
-        "input_tokens": 134430,
-        "output_tokens": 14251,
-        "reasoning_output_tokens": 39,
-        "total_tokens": 15286896,
-        "unpriced_total_tokens": 0
+        "cached_input_tokens": 16992612,
+        "conversation_count": 78,
+        "estimated_cost_usd": "2.094949",
+        "input_tokens": 227350,
+        "output_tokens": 23484,
+        "reasoning_output_tokens": 59,
+        "total_tokens": 17243446,
+        "unpriced_total_tokens": 663262
       }
     }
   ],
