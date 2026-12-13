@@ -28,17 +28,17 @@
         "unpriced_total_tokens": 5782121
       },
       {
-        "billable_total_tokens": 33561819848,
+        "billable_total_tokens": 33562457946,
         "cache_creation_input_tokens": 695711216,
-        "cached_input_tokens": 30667938777,
-        "conversation_count": 150418,
+        "cached_input_tokens": 30668504537,
+        "conversation_count": 150433,
         "estimated_cost_usd": "13270.996974",
-        "input_tokens": 1969930024,
-        "output_tokens": 228239831,
+        "input_tokens": 1969996411,
+        "output_tokens": 228245782,
         "reasoning_output_tokens": 0,
         "source": "cursor",
-        "total_tokens": 33561819848,
-        "unpriced_total_tokens": 6969867146
+        "total_tokens": 33562457946,
+        "unpriced_total_tokens": 6970505244
       },
       {
         "billable_total_tokens": 50509,
@@ -55,20 +55,20 @@
       }
     ],
     "totals": {
-      "billable_total_tokens": 80285662362,
+      "billable_total_tokens": 80286300460,
       "cache_creation_input_tokens": 1063681036,
-      "cached_input_tokens": 75103818692,
-      "conversation_count": 405227,
+      "cached_input_tokens": 75104384452,
+      "conversation_count": 405242,
       "estimated_cost_usd": "36340.509525",
-      "input_tokens": 3906160311,
-      "output_tokens": 355407807,
+      "input_tokens": 3906226698,
+      "output_tokens": 355413758,
       "reasoning_output_tokens": 45354520,
-      "total_tokens": 80285662362,
-      "unpriced_total_tokens": 6975649267
+      "total_tokens": 80286300460,
+      "unpriced_total_tokens": 6976287365
     }
   },
-  "content_sha256": "5f3a23b4e14b034ea664a9bfde1b5225d588e3f7712c800bab3fb7ab57fd817a",
-  "content_updated_at": "2026-12-14T00:00:10+08:00",
+  "content_sha256": "b8f2dbaea13301915cfe65ceed07d7f4e228e4691fb06888e095b0db43de3435",
+  "content_updated_at": "2026-12-14T00:15:38+08:00",
   "cost": {
     "kind": "estimate",
     "note": "Sum of TokenTracker computeRowCost. Not an invoice. Unpriced models add 0 and increment unpriced_total_tokens."
