@@ -5,5 +5,5 @@
 [![tokens](assets/tokentracker/tokens.svg)](https://github.com/zaizuole/zaizuole)
 [![estimated cost](assets/tokentracker/cost.svg)](https://github.com/zaizuole/zaizuole/blob/main/data/tokentracker/summary.json)
 
-内容更新时间：2026-12-14T08:53:09+08:00。累计 80.3B tokens，估算 $36349。今日 36.2M tokens，估算 $2.98。
+内容更新时间：2026-12-14T09:09:34+08:00。累计 80.3B tokens，估算 $36350。今日 38.7M tokens，估算 $3.83。
 <!-- tokentracker-usage:end -->
