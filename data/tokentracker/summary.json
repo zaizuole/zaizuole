@@ -15,16 +15,16 @@
         "unpriced_total_tokens": 0
       },
       {
-        "billable_total_tokens": 45690120570,
+        "billable_total_tokens": 45725770526,
         "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 43732693188,
-        "conversation_count": 267745,
-        "estimated_cost_usd": "21814.220053",
-        "input_tokens": 1977755614,
-        "output_tokens": 125705950,
-        "reasoning_output_tokens": 44816000,
+        "cached_input_tokens": 43767885583,
+        "conversation_count": 267849,
+        "estimated_cost_usd": "21832.194499",
+        "input_tokens": 1978170884,
+        "output_tokens": 125748241,
+        "reasoning_output_tokens": 44825504,
         "source": "codex",
-        "total_tokens": 45690120570,
+        "total_tokens": 45725770526,
         "unpriced_total_tokens": 5782121
       },
       {
@@ -55,20 +55,20 @@
       }
     ],
     "totals": {
-      "billable_total_tokens": 84810408170,
+      "billable_total_tokens": 84846058126,
       "cache_creation_input_tokens": 1064313588,
-      "cached_input_tokens": 79513839897,
-      "conversation_count": 423558,
-      "estimated_cost_usd": "38181.113334",
-      "input_tokens": 4011887267,
-      "output_tokens": 363728446,
-      "reasoning_output_tokens": 47489154,
-      "total_tokens": 84810408170,
+      "cached_input_tokens": 79549032292,
+      "conversation_count": 423662,
+      "estimated_cost_usd": "38199.087780",
+      "input_tokens": 4012302537,
+      "output_tokens": 363770737,
+      "reasoning_output_tokens": 47498658,
+      "total_tokens": 84846058126,
       "unpriced_total_tokens": 7099220060
     }
   },
-  "content_sha256": "b0e15bb88e97cd3a59fa24c54d80d7aa000a39c4bffa9362fda5c40cc7edd05a",
-  "content_updated_at": "2026-12-16T07:25:26+08:00",
+  "content_sha256": "1fd13d3fc6f04c1c95bd62706bea23cf07cb29e9f4e5d6d88c171130f0da25a4",
+  "content_updated_at": "2026-12-16T07:40:44+08:00",
   "cost": {
     "kind": "estimate",
     "note": "Sum of TokenTracker computeRowCost. Not an invoice. Unpriced models add 0 and increment unpriced_total_tokens."
@@ -85,16 +85,16 @@
   "today_usage": {
     "sources": [
       {
-        "billable_total_tokens": 706241509,
+        "billable_total_tokens": 741891465,
         "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 693450914,
-        "conversation_count": 1801,
-        "estimated_cost_usd": "315.811101",
-        "input_tokens": 11629507,
-        "output_tokens": 1161088,
-        "reasoning_output_tokens": 522371,
+        "cached_input_tokens": 728643309,
+        "conversation_count": 1905,
+        "estimated_cost_usd": "333.785547",
+        "input_tokens": 12044777,
+        "output_tokens": 1203379,
+        "reasoning_output_tokens": 531875,
         "source": "codex",
-        "total_tokens": 706241509,
+        "total_tokens": 741891465,
         "unpriced_total_tokens": 0
       },
       {
@@ -112,15 +112,15 @@
       }
     ],
     "totals": {
-      "billable_total_tokens": 708791227,
+      "billable_total_tokens": 744441183,
       "cache_creation_input_tokens": 0,
-      "cached_input_tokens": 695787682,
-      "conversation_count": 1867,
-      "estimated_cost_usd": "315.811101",
-      "input_tokens": 11812212,
-      "output_tokens": 1191333,
-      "reasoning_output_tokens": 522371,
-      "total_tokens": 708791227,
+      "cached_input_tokens": 730980077,
+      "conversation_count": 1971,
+      "estimated_cost_usd": "333.785547",
+      "input_tokens": 12227482,
+      "output_tokens": 1233624,
+      "reasoning_output_tokens": 531875,
+      "total_tokens": 744441183,
       "unpriced_total_tokens": 2549718
     }
   }
