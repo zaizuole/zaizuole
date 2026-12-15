@@ -805,30 +805,43 @@
       "day": "2026-12-16",
       "sources": [
         {
-          "billable_total_tokens": 306401897,
+          "billable_total_tokens": 333731043,
           "cache_creation_input_tokens": 0,
-          "cached_input_tokens": 301814665,
-          "conversation_count": 825,
-          "estimated_cost_usd": "120.734919",
-          "input_tokens": 3996675,
-          "output_tokens": 590557,
-          "reasoning_output_tokens": 281445,
+          "cached_input_tokens": 328855875,
+          "conversation_count": 899,
+          "estimated_cost_usd": "130.852584",
+          "input_tokens": 4218313,
+          "output_tokens": 656855,
+          "reasoning_output_tokens": 311408,
           "source": "codex",
-          "total_tokens": 306401897,
+          "total_tokens": 333731043,
           "unpriced_total_tokens": 0
+        },
+        {
+          "billable_total_tokens": 1035447,
+          "cache_creation_input_tokens": 0,
+          "cached_input_tokens": 937856,
+          "conversation_count": 29,
+          "estimated_cost_usd": "0.000000",
+          "input_tokens": 83909,
+          "output_tokens": 13682,
+          "reasoning_output_tokens": 0,
+          "source": "cursor",
+          "total_tokens": 1035447,
+          "unpriced_total_tokens": 1035447
         }
       ],
       "totals": {
-        "billable_total_tokens": 306401897,
+        "billable_total_tokens": 334766490,
         "cache_creation_input_tokens": 0,
-        "cached_input_tokens": 301814665,
-        "conversation_count": 825,
-        "estimated_cost_usd": "120.734919",
-        "input_tokens": 3996675,
-        "output_tokens": 590557,
-        "reasoning_output_tokens": 281445,
-        "total_tokens": 306401897,
-        "unpriced_total_tokens": 0
+        "cached_input_tokens": 329793731,
+        "conversation_count": 928,
+        "estimated_cost_usd": "130.852584",
+        "input_tokens": 4302222,
+        "output_tokens": 670537,
+        "reasoning_output_tokens": 311408,
+        "total_tokens": 334766490,
+        "unpriced_total_tokens": 1035447
       }
     }
   ],
