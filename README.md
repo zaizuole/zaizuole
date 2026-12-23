@@ -1,9 +1,9 @@
 
 ### AI 编程用量
 
-<!-- burnrate:start -->
-[![tokens](assets/burnrate/tokens.svg)](https://github.com/zaizuole/zaizuole)
-[![estimated cost](assets/burnrate/cost.svg)](https://github.com/zaizuole/zaizuole/blob/main/data/burnrate/summary.json)
+<!-- tokman:start -->
+[![tokens](assets/tokman/tokens.svg)](https://github.com/zaizuole/zaizuole)
+[![estimated cost](assets/tokman/cost.svg)](https://github.com/zaizuole/zaizuole/blob/main/data/tokman/summary.json)
 
-内容更新时间：2026-12-23T15:28:54+08:00。累计 63.1B tokens，估算 $34970。今日 385M tokens，估算 $251。
-<!-- burnrate:end -->
+内容更新时间：2026-12-23T15:38:54+08:00。累计 70.3B tokens，估算 $38891。今日 418M tokens，估算 $262。
+<!-- tokman:end -->
