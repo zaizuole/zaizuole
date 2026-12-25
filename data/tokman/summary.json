@@ -2,28 +2,28 @@
   "generator": "tokman",
   "today": "2026-12-26",
   "all_time": {
-    "total": 73271296088,
-    "input": 2705512338,
-    "cache_read": 69333372322,
-    "cache_write": 998150611,
-    "output": 234260817,
-    "cost_usd": 41141.43,
+    "total": 73286527408,
+    "input": 2705742295,
+    "cache_read": 69347996379,
+    "cache_write": 998477018,
+    "output": 234311716,
+    "cost_usd": 41149.18,
     "sources": {
       "cursor": {
-        "total": 14408077571,
-        "input": 532781622,
-        "cache_read": 13268017019,
+        "total": 14409232846,
+        "input": 533011449,
+        "cache_read": 13268938235,
         "cache_write": 524919430,
-        "output": 82359500,
-        "cost_usd": 10379.36
+        "output": 82363732,
+        "cost_usd": 10381.25
       },
       "claude": {
-        "total": 7205131151,
-        "input": 53205502,
-        "cache_read": 6662164819,
-        "cache_write": 473231181,
-        "output": 16529649,
-        "cost_usd": 4225.37
+        "total": 7219207196,
+        "input": 53205632,
+        "cache_read": 6675867660,
+        "cache_write": 473557588,
+        "output": 16576316,
+        "cost_usd": 4231.23
       },
       "codex": {
         "total": 51658036857,
@@ -44,28 +44,28 @@
     }
   },
   "day": {
-    "total": 111908111,
-    "input": 1867710,
-    "cache_read": 107407170,
-    "cache_write": 2181078,
-    "output": 452153,
-    "cost_usd": 110.91,
+    "total": 127139431,
+    "input": 2097667,
+    "cache_read": 122031227,
+    "cache_write": 2507485,
+    "output": 503052,
+    "cost_usd": 118.66,
     "sources": {
       "claude": {
-        "total": 56487462,
-        "input": 786,
-        "cache_read": 54052418,
-        "cache_write": 2181078,
-        "output": 253180,
-        "cost_usd": 31.98
+        "total": 70563507,
+        "input": 916,
+        "cache_read": 67755259,
+        "cache_write": 2507485,
+        "output": 299847,
+        "cost_usd": 37.84
       },
       "cursor": {
-        "total": 55420649,
-        "input": 1866924,
-        "cache_read": 53354752,
+        "total": 56575924,
+        "input": 2096751,
+        "cache_read": 54275968,
         "cache_write": 0,
-        "output": 198973,
-        "cost_usd": 78.93
+        "output": 203205,
+        "cost_usd": 80.83
       }
     }
   }
