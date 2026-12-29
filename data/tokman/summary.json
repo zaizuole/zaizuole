@@ -2,20 +2,20 @@
   "generator": "tokman",
   "today": "2026-12-30",
   "all_time": {
-    "total": 75721098864,
-    "input": 2769754720,
-    "cache_read": 71667711060,
+    "total": 75721647964,
+    "input": 2769813998,
+    "cache_read": 71668193492,
     "cache_write": 1042482823,
-    "output": 241150261,
-    "cost_usd": 43100.76,
+    "output": 241157651,
+    "cost_usd": 43101.57,
     "sources": {
       "cursor": {
-        "total": 14851193008,
-        "input": 568250789,
-        "cache_read": 13673219835,
+        "total": 14851742108,
+        "input": 568310067,
+        "cache_read": 13673702267,
         "cache_write": 524919430,
-        "output": 84802954,
-        "cost_usd": 11031.66
+        "output": 84810344,
+        "cost_usd": 11032.46
       },
       "claude": {
         "total": 7634390550,
@@ -44,12 +44,12 @@
     }
   },
   "day": {
-    "total": 46000313,
-    "input": 468801,
-    "cache_read": 44642354,
+    "total": 46549413,
+    "input": 528079,
+    "cache_read": 45124786,
     "cache_write": 757054,
-    "output": 132104,
-    "cost_usd": 16.4,
+    "output": 139494,
+    "cost_usd": 17.21,
     "sources": {
       "claude": {
         "total": 9498699,
@@ -68,12 +68,12 @@
         "cost_usd": 5.05
       },
       "cursor": {
-        "total": 1041001,
-        "input": 175323,
-        "cache_read": 849536,
+        "total": 1590101,
+        "input": 234601,
+        "cache_read": 1331968,
         "cache_write": 0,
-        "output": 16142,
-        "cost_usd": 1.74
+        "output": 23532,
+        "cost_usd": 2.55
       }
     }
   }
