@@ -2,20 +2,20 @@
   "generator": "tokman",
   "today": "2026-12-31",
   "all_time": {
-    "total": 76693593736,
-    "input": 2800231156,
-    "cache_read": 72595300631,
+    "total": 76695187590,
+    "input": 2800431870,
+    "cache_read": 72596678166,
     "cache_write": 1053644920,
-    "output": 244417029,
-    "cost_usd": 43902.91,
+    "output": 244432634,
+    "cost_usd": 43904.2,
     "sources": {
       "cursor": {
-        "total": 15074931018,
-        "input": 582822802,
-        "cache_read": 13881251451,
+        "total": 15075435731,
+        "input": 582937025,
+        "cache_read": 13881634299,
         "cache_write": 524919430,
-        "output": 85937335,
-        "cost_usd": 11349
+        "output": 85944977,
+        "cost_usd": 11349.93
       },
       "claude": {
         "total": 7740290251,
@@ -26,12 +26,12 @@
         "cost_usd": 4819.45
       },
       "codex": {
-        "total": 53869328585,
-        "input": 2163470765,
-        "cache_read": 51565787503,
+        "total": 53870417726,
+        "input": 2163557256,
+        "cache_read": 51566782190,
         "cache_write": 0,
-        "output": 140070317,
-        "cost_usd": 27734.19
+        "output": 140078280,
+        "cost_usd": 27734.54
       },
       "grok": {
         "total": 50509,
@@ -52,12 +52,12 @@
     }
   },
   "day": {
-    "total": 2224975,
-    "input": 310933,
-    "cache_read": 1890290,
+    "total": 3818829,
+    "input": 511647,
+    "cache_read": 3267825,
     "cache_write": 0,
-    "output": 23752,
-    "cost_usd": 1.76,
+    "output": 39357,
+    "cost_usd": 3.05,
     "sources": {
       "antigravity": {
         "total": 1041603,
@@ -68,12 +68,20 @@
         "cost_usd": 0
       },
       "cursor": {
-        "total": 1183372,
-        "input": 134378,
-        "cache_read": 1032832,
+        "total": 1688085,
+        "input": 248601,
+        "cache_read": 1415680,
         "cache_write": 0,
-        "output": 16162,
-        "cost_usd": 1.76
+        "output": 23804,
+        "cost_usd": 2.7
+      },
+      "codex": {
+        "total": 1089141,
+        "input": 86491,
+        "cache_read": 994687,
+        "cache_write": 0,
+        "output": 7963,
+        "cost_usd": 0.35
       }
     }
   }
