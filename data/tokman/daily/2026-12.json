@@ -926,12 +926,12 @@
       }
     },
     "2026-12-31": {
-      "total": 1041603,
-      "input": 176555,
-      "cache_read": 857458,
+      "total": 1626003,
+      "input": 242021,
+      "cache_read": 1368434,
       "cache_write": 0,
-      "output": 7590,
-      "cost_usd": 0,
+      "output": 15548,
+      "cost_usd": 0.87,
       "sources": {
         "antigravity": {
           "total": 1041603,
@@ -940,6 +940,14 @@
           "cache_write": 0,
           "output": 7590,
           "cost_usd": 0
+        },
+        "cursor": {
+          "total": 584400,
+          "input": 65466,
+          "cache_read": 510976,
+          "cache_write": 0,
+          "output": 7958,
+          "cost_usd": 0.87
         }
       }
     }
