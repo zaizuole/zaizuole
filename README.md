@@ -5,5 +5,5 @@
 [![tokens](assets/tokman/tokens.svg)](https://github.com/zaizuole/zaizuole)
 [![estimated cost](assets/tokman/cost.svg)](https://github.com/zaizuole/zaizuole/blob/main/data/tokman/summary.json)
 
-内容更新时间：2027-01-01T00:57:39+08:00。累计 77.2B tokens，估算 $44346。今日 31M tokens，估算 $12。
+内容更新时间：2027-01-01T01:49:06+08:00。累计 77.2B tokens，估算 $44346。今日 32M tokens，估算 $12。
 <!-- tokman:end -->
