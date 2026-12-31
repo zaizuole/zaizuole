@@ -926,12 +926,12 @@
       }
     },
     "2026-12-31": {
-      "total": 12060876,
-      "input": 1264459,
-      "cache_read": 10657526,
-      "cache_write": 0,
-      "output": 138891,
-      "cost_usd": 13.14,
+      "total": 27164061,
+      "input": 2244663,
+      "cache_read": 24271849,
+      "cache_write": 436244,
+      "output": 211305,
+      "cost_usd": 29.12,
       "sources": {
         "antigravity": {
           "total": 1041603,
@@ -942,20 +942,28 @@
           "cost_usd": 0
         },
         "cursor": {
-          "total": 8549504,
-          "input": 942157,
-          "cache_read": 7488128,
+          "total": 16723080,
+          "input": 1608326,
+          "cache_read": 14949504,
           "cache_write": 0,
-          "output": 119219,
-          "cost_usd": 12.69
+          "output": 165250,
+          "cost_usd": 23.37
         },
         "codex": {
-          "total": 2469769,
-          "input": 145747,
-          "cache_read": 2311940,
+          "total": 7114161,
+          "input": 459762,
+          "cache_read": 6624759,
           "cache_write": 0,
-          "output": 12082,
-          "cost_usd": 0.45
+          "output": 29640,
+          "cost_usd": 1.89
+        },
+        "claude": {
+          "total": 2285217,
+          "input": 20,
+          "cache_read": 1840128,
+          "cache_write": 436244,
+          "output": 8825,
+          "cost_usd": 3.87
         }
       }
     }
