@@ -1,0 +1,31 @@
+{
+  "month": "2027-01",
+  "days": {
+    "2027-01-01": {
+      "total": 6348916,
+      "input": 40736,
+      "cache_read": 6192863,
+      "cache_write": 93309,
+      "output": 22008,
+      "cost_usd": 1.75,
+      "sources": {
+        "claude": {
+          "total": 525329,
+          "input": 14,
+          "cache_read": 427314,
+          "cache_write": 93309,
+          "output": 4692,
+          "cost_usd": 0.91
+        },
+        "codex": {
+          "total": 5823587,
+          "input": 40722,
+          "cache_read": 5765549,
+          "cache_write": 0,
+          "output": 17316,
+          "cost_usd": 0.83
+        }
+      }
+    }
+  }
+}
