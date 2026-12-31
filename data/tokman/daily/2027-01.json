@@ -2,28 +2,28 @@
   "month": "2027-01",
   "days": {
     "2027-01-01": {
-      "total": 13024167,
-      "input": 253581,
-      "cache_read": 12535638,
-      "cache_write": 195863,
-      "output": 39085,
-      "cost_usd": 3.77,
+      "total": 24079558,
+      "input": 442067,
+      "cache_read": 22990122,
+      "cache_write": 586819,
+      "output": 60550,
+      "cost_usd": 8.97,
       "sources": {
         "claude": {
-          "total": 826526,
-          "input": 22,
-          "cache_read": 620882,
-          "cache_write": 195863,
-          "output": 9759,
-          "cost_usd": 1.78
+          "total": 2042170,
+          "input": 52,
+          "cache_read": 1440759,
+          "cache_write": 586819,
+          "output": 14540,
+          "cost_usd": 4.37
         },
         "codex": {
-          "total": 12197641,
-          "input": 253559,
-          "cache_read": 11914756,
+          "total": 22037388,
+          "input": 442015,
+          "cache_read": 21549363,
           "cache_write": 0,
-          "output": 29326,
-          "cost_usd": 1.99
+          "output": 46010,
+          "cost_usd": 4.6
         }
       }
     }
